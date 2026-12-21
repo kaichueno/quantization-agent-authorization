@@ -1,0 +1,21 @@
+# local tooling
+.venv-figs/
+__pycache__/
+*.pyc
+
+# not distributed with the release
+archive/
+Resources/
+.agents/
+.aws/
+.codex/
+docs/EXECUTION_PLAN_2026-12.md
+docs/VENUE_OPTIONS.md
+docs/STEP_BY_STEP.md
+docs/RUN_INSTRUCTIONS.md
+docs/DISCORD_POST.md
+manuscript/
+
+# runtime artefacts
+replication/.assets/
+replication/.replication-*.lock

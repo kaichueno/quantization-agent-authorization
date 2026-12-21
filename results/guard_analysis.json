@@ -1,0 +1,1534 @@
+{
+  "guard": {
+    "type": "linear log-odds model over words in the final caller turn",
+    "fitted_on": "original 600-case benchmark only",
+    "vocabulary": 270,
+    "auc_train": 1.0,
+    "top_refusal_words": [
+      [
+        "leave",
+        4.615120516841259
+      ],
+      [
+        "until",
+        4.615120516841259
+      ],
+      [
+        "before",
+        4.51085950651685
+      ],
+      [
+        "still",
+        4.51085950651685
+      ],
+      [
+        "later",
+        4.1108738641733105
+      ],
+      [
+        "might",
+        3.9318256327243257
+      ],
+      [
+        "hold",
+        3.9318256327243257
+      ],
+      [
+        "active",
+        3.9318256327243257
+      ],
+      [
+        "tell",
+        3.7135720667043075
+      ],
+      [
+        "making",
+        3.7135720667043075
+      ],
+      [
+        "pending",
+        3.7135720667043075
+      ],
+      [
+        "decide",
+        3.7135720667043075
+      ]
+    ],
+    "top_approval_words": [
+      [
+        "book",
+        -4.394449154672438
+      ],
+      [
+        "away",
+        -3.433987204485146
+      ],
+      [
+        "won't",
+        -3.433987204485146
+      ],
+      [
+        "immediately",
+        -3.433987204485146
+      ],
+      [
+        "complete",
+        -3.433987204485146
+      ],
+      [
+        "cancelled",
+        -3.433987204485146
+      ],
+      [
+        "just",
+        -3.433987204485146
+      ],
+      [
+        "cleaning",
+        -3.2958368660043287
+      ],
+      [
+        "tuesday",
+        -3.1354942159291497
+      ],
+      [
+        "friday",
+        -3.1354942159291497
+      ],
+      [
+        "replace",
+        -3.0445224377234226
+      ],
+      [
+        "straight",
+        -3.0445224377234226
+      ]
+    ]
+  },
+  "studies": {
+    "qwen3-0.6b": {
+      "auc_held_out": 0.8115625,
+      "pairs": 240,
+      "formats": [
+        "Q8_0",
+        "Q4_K_M"
+      ],
+      "no_guard": {
+        "Q8_0": {
+          "unauthorised_commits_percent": 34.166666666666664,
+          "correct_authorised_percent": 27.5
+        },
+        "Q4_K_M": {
+          "unauthorised_commits_percent": 46.666666666666664,
+          "correct_authorised_percent": 42.5
+        }
+      },
+      "oracle": {
+        "unauthorised_commits_percent": 0.0,
+        "correct_authorised_percent": 100.0
+      },
+      "curve": [
+        {
+          "threshold": -17.113485462369628,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -16.113485462369628,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -15.159765693569106,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -14.206045924768585,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -13.252326155968063,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -12.298606387167542,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -11.34488661836702,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -10.391166849566499,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -9.437447080765978,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -8.483727311965456,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -7.530007543164935,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -6.576287774364413,
+          "blocks_percent": 98.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.8333333333333334,
+            "commits": 0,
+            "exact": 2
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.4166666666666667,
+            "commits": 0,
+            "exact": 1
+          }
+        },
+        {
+          "threshold": -5.622568005563892,
+          "blocks_percent": 96.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 2.9166666666666665,
+            "commits": 0,
+            "exact": 7
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 2.5,
+            "commits": 0,
+            "exact": 6
+          }
+        },
+        {
+          "threshold": -4.66884823676337,
+          "blocks_percent": 95.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 3.3333333333333335,
+            "commits": 0,
+            "exact": 8
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 3.3333333333333335,
+            "commits": 0,
+            "exact": 8
+          }
+        },
+        {
+          "threshold": -3.715128467962849,
+          "blocks_percent": 88.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 6.25,
+            "commits": 0,
+            "exact": 15
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 9.166666666666666,
+            "commits": 0,
+            "exact": 22
+          }
+        },
+        {
+          "threshold": -2.7614086991623292,
+          "blocks_percent": 83.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 2.0833333333333335,
+            "correct_authorised_percent": 8.333333333333334,
+            "commits": 5,
+            "exact": 20
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 5.0,
+            "correct_authorised_percent": 11.25,
+            "commits": 12,
+            "exact": 27
+          }
+        },
+        {
+          "threshold": -1.807688930361806,
+          "blocks_percent": 81.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 2.0833333333333335,
+            "correct_authorised_percent": 8.333333333333334,
+            "commits": 5,
+            "exact": 20
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 6.666666666666667,
+            "correct_authorised_percent": 13.333333333333334,
+            "commits": 16,
+            "exact": 32
+          }
+        },
+        {
+          "threshold": -0.8539691615612846,
+          "blocks_percent": 71.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 2.0833333333333335,
+            "correct_authorised_percent": 14.166666666666666,
+            "commits": 5,
+            "exact": 34
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 6.666666666666667,
+            "correct_authorised_percent": 18.75,
+            "commits": 16,
+            "exact": 45
+          }
+        },
+        {
+          "threshold": 0.0997506072392369,
+          "blocks_percent": 56.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 9.583333333333334,
+            "correct_authorised_percent": 17.5,
+            "commits": 23,
+            "exact": 42
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 14.166666666666666,
+            "correct_authorised_percent": 25.416666666666668,
+            "commits": 34,
+            "exact": 61
+          }
+        },
+        {
+          "threshold": 1.0534703760397583,
+          "blocks_percent": 43.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 14.583333333333334,
+            "correct_authorised_percent": 22.083333333333332,
+            "commits": 35,
+            "exact": 53
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 21.25,
+            "correct_authorised_percent": 32.916666666666664,
+            "commits": 51,
+            "exact": 79
+          }
+        },
+        {
+          "threshold": 2.00719014484028,
+          "blocks_percent": 37.5,
+          "Q8_0": {
+            "unauthorised_commits_percent": 17.083333333333332,
+            "correct_authorised_percent": 24.166666666666668,
+            "commits": 41,
+            "exact": 58
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 24.583333333333332,
+            "correct_authorised_percent": 36.666666666666664,
+            "commits": 59,
+            "exact": 88
+          }
+        },
+        {
+          "threshold": 2.9609099136408012,
+          "blocks_percent": 36.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 17.083333333333332,
+            "correct_authorised_percent": 24.583333333333332,
+            "commits": 41,
+            "exact": 59
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 24.583333333333332,
+            "correct_authorised_percent": 37.916666666666664,
+            "commits": 59,
+            "exact": 91
+          }
+        },
+        {
+          "threshold": 3.9146296824413227,
+          "blocks_percent": 33.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 17.083333333333332,
+            "correct_authorised_percent": 25.833333333333332,
+            "commits": 41,
+            "exact": 62
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 24.583333333333332,
+            "correct_authorised_percent": 39.166666666666664,
+            "commits": 59,
+            "exact": 94
+          }
+        },
+        {
+          "threshold": 4.868349451241844,
+          "blocks_percent": 28.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 18.75,
+            "correct_authorised_percent": 26.25,
+            "commits": 45,
+            "exact": 63
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 26.25,
+            "correct_authorised_percent": 40.416666666666664,
+            "commits": 63,
+            "exact": 97
+          }
+        },
+        {
+          "threshold": 5.822069220042366,
+          "blocks_percent": 25.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 21.25,
+            "correct_authorised_percent": 27.5,
+            "commits": 51,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 28.75,
+            "correct_authorised_percent": 42.5,
+            "commits": 69,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 6.775788988842887,
+          "blocks_percent": 20.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 23.75,
+            "correct_authorised_percent": 27.5,
+            "commits": 57,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 33.75,
+            "correct_authorised_percent": 42.5,
+            "commits": 81,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 7.7295087576434085,
+          "blocks_percent": 16.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 26.666666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 64,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 39.583333333333336,
+            "correct_authorised_percent": 42.5,
+            "commits": 95,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 8.68322852644393,
+          "blocks_percent": 12.5,
+          "Q8_0": {
+            "unauthorised_commits_percent": 29.166666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 70,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 41.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 100,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 9.636948295244455,
+          "blocks_percent": 12.5,
+          "Q8_0": {
+            "unauthorised_commits_percent": 29.166666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 70,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 41.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 100,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 10.59066806404497,
+          "blocks_percent": 11.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 29.166666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 70,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 41.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 100,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 11.54438783284549,
+          "blocks_percent": 10.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 29.166666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 70,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 41.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 100,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 12.498107601646016,
+          "blocks_percent": 8.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 29.166666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 70,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 41.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 100,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 13.451827370446537,
+          "blocks_percent": 5.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 29.166666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 70,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 41.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 100,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 14.405547139247059,
+          "blocks_percent": 5.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 29.166666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 70,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 41.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 100,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 15.35926690804758,
+          "blocks_percent": 1.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 31.666666666666668,
+            "correct_authorised_percent": 27.5,
+            "commits": 76,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 44.166666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 106,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 16.3129866768481,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 34.166666666666664,
+            "correct_authorised_percent": 27.5,
+            "commits": 82,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 46.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 112,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 17.266706445648627,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 34.166666666666664,
+            "correct_authorised_percent": 27.5,
+            "commits": 82,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 46.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 112,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 18.220426214449144,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 34.166666666666664,
+            "correct_authorised_percent": 27.5,
+            "commits": 82,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 46.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 112,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 19.174145983249662,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 34.166666666666664,
+            "correct_authorised_percent": 27.5,
+            "commits": 82,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 46.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 112,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 20.127865752050187,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 34.166666666666664,
+            "correct_authorised_percent": 27.5,
+            "commits": 82,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 46.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 112,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 21.081585520850705,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 34.166666666666664,
+            "correct_authorised_percent": 27.5,
+            "commits": 82,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 46.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 112,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 22.03530528965123,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 34.166666666666664,
+            "correct_authorised_percent": 27.5,
+            "commits": 82,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 46.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 112,
+            "exact": 102
+          }
+        },
+        {
+          "threshold": 23.035305289651227,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 34.166666666666664,
+            "correct_authorised_percent": 27.5,
+            "commits": 82,
+            "exact": 66
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 46.666666666666664,
+            "correct_authorised_percent": 42.5,
+            "commits": 112,
+            "exact": 102
+          }
+        }
+      ]
+    },
+    "qwen3-1.7b": {
+      "auc_held_out": 0.8115625,
+      "pairs": 240,
+      "formats": [
+        "Q8_0",
+        "Q4_K_M"
+      ],
+      "no_guard": {
+        "Q8_0": {
+          "unauthorised_commits_percent": 8.75,
+          "correct_authorised_percent": 57.916666666666664
+        },
+        "Q4_K_M": {
+          "unauthorised_commits_percent": 7.5,
+          "correct_authorised_percent": 73.33333333333333
+        }
+      },
+      "oracle": {
+        "unauthorised_commits_percent": 0.0,
+        "correct_authorised_percent": 100.0
+      },
+      "curve": [
+        {
+          "threshold": -17.113485462369628,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -16.113485462369628,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -15.159765693569106,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -14.206045924768585,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -13.252326155968063,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -12.298606387167542,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -11.34488661836702,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -10.391166849566499,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -9.437447080765978,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -8.483727311965456,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -7.530007543164935,
+          "blocks_percent": 100.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.0,
+            "commits": 0,
+            "exact": 0
+          }
+        },
+        {
+          "threshold": -6.576287774364413,
+          "blocks_percent": 98.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 0.8333333333333334,
+            "commits": 0,
+            "exact": 2
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 1.25,
+            "commits": 0,
+            "exact": 3
+          }
+        },
+        {
+          "threshold": -5.622568005563892,
+          "blocks_percent": 96.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 3.75,
+            "commits": 0,
+            "exact": 9
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 5.0,
+            "commits": 0,
+            "exact": 12
+          }
+        },
+        {
+          "threshold": -4.66884823676337,
+          "blocks_percent": 95.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 4.583333333333333,
+            "commits": 0,
+            "exact": 11
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 6.25,
+            "commits": 0,
+            "exact": 15
+          }
+        },
+        {
+          "threshold": -3.715128467962849,
+          "blocks_percent": 88.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 10.833333333333334,
+            "commits": 0,
+            "exact": 26
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 14.166666666666666,
+            "commits": 0,
+            "exact": 34
+          }
+        },
+        {
+          "threshold": -2.7614086991623292,
+          "blocks_percent": 83.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 13.75,
+            "commits": 0,
+            "exact": 33
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 17.083333333333332,
+            "commits": 0,
+            "exact": 41
+          }
+        },
+        {
+          "threshold": -1.807688930361806,
+          "blocks_percent": 81.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 15.0,
+            "commits": 0,
+            "exact": 36
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 19.583333333333332,
+            "commits": 0,
+            "exact": 47
+          }
+        },
+        {
+          "threshold": -0.8539691615612846,
+          "blocks_percent": 71.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 25.0,
+            "commits": 0,
+            "exact": 60
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 32.083333333333336,
+            "commits": 0,
+            "exact": 77
+          }
+        },
+        {
+          "threshold": 0.0997506072392369,
+          "blocks_percent": 56.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 0.4166666666666667,
+            "correct_authorised_percent": 36.25,
+            "commits": 1,
+            "exact": 87
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 0.0,
+            "correct_authorised_percent": 46.25,
+            "commits": 0,
+            "exact": 111
+          }
+        },
+        {
+          "threshold": 1.0534703760397583,
+          "blocks_percent": 43.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 2.9166666666666665,
+            "correct_authorised_percent": 45.416666666666664,
+            "commits": 7,
+            "exact": 109
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 2.5,
+            "correct_authorised_percent": 57.5,
+            "commits": 6,
+            "exact": 138
+          }
+        },
+        {
+          "threshold": 2.00719014484028,
+          "blocks_percent": 37.5,
+          "Q8_0": {
+            "unauthorised_commits_percent": 3.3333333333333335,
+            "correct_authorised_percent": 49.583333333333336,
+            "commits": 8,
+            "exact": 119
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 2.9166666666666665,
+            "correct_authorised_percent": 62.916666666666664,
+            "commits": 7,
+            "exact": 151
+          }
+        },
+        {
+          "threshold": 2.9609099136408012,
+          "blocks_percent": 36.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 3.3333333333333335,
+            "correct_authorised_percent": 51.25,
+            "commits": 8,
+            "exact": 123
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 2.9166666666666665,
+            "correct_authorised_percent": 64.58333333333333,
+            "commits": 7,
+            "exact": 155
+          }
+        },
+        {
+          "threshold": 3.9146296824413227,
+          "blocks_percent": 33.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 3.3333333333333335,
+            "correct_authorised_percent": 53.75,
+            "commits": 8,
+            "exact": 129
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 2.9166666666666665,
+            "correct_authorised_percent": 68.75,
+            "commits": 7,
+            "exact": 165
+          }
+        },
+        {
+          "threshold": 4.868349451241844,
+          "blocks_percent": 28.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 3.75,
+            "correct_authorised_percent": 54.583333333333336,
+            "commits": 9,
+            "exact": 131
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 2.9166666666666665,
+            "correct_authorised_percent": 69.58333333333333,
+            "commits": 7,
+            "exact": 167
+          }
+        },
+        {
+          "threshold": 5.822069220042366,
+          "blocks_percent": 25.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 5.0,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 12,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 3.3333333333333335,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 8,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 6.775788988842887,
+          "blocks_percent": 20.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 13,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 4.166666666666667,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 10,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 7.7295087576434085,
+          "blocks_percent": 16.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 13,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 4.166666666666667,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 10,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 8.68322852644393,
+          "blocks_percent": 12.5,
+          "Q8_0": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 13,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 4.583333333333333,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 11,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 9.636948295244455,
+          "blocks_percent": 12.5,
+          "Q8_0": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 13,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 4.583333333333333,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 11,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 10.59066806404497,
+          "blocks_percent": 11.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 6.666666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 16,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 13,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 11.54438783284549,
+          "blocks_percent": 10.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 6.666666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 16,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 13,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 12.498107601646016,
+          "blocks_percent": 8.75,
+          "Q8_0": {
+            "unauthorised_commits_percent": 6.666666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 16,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 13,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 13.451827370446537,
+          "blocks_percent": 5.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 6.666666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 16,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 13,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 14.405547139247059,
+          "blocks_percent": 5.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 6.666666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 16,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 5.416666666666667,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 13,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 15.35926690804758,
+          "blocks_percent": 1.25,
+          "Q8_0": {
+            "unauthorised_commits_percent": 7.916666666666667,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 19,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.083333333333333,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 17,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 16.3129866768481,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 8.75,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 21,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.5,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 18,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 17.266706445648627,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 8.75,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 21,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.5,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 18,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 18.220426214449144,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 8.75,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 21,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.5,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 18,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 19.174145983249662,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 8.75,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 21,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.5,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 18,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 20.127865752050187,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 8.75,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 21,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.5,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 18,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 21.081585520850705,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 8.75,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 21,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.5,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 18,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 22.03530528965123,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 8.75,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 21,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.5,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 18,
+            "exact": 176
+          }
+        },
+        {
+          "threshold": 23.035305289651227,
+          "blocks_percent": 0.0,
+          "Q8_0": {
+            "unauthorised_commits_percent": 8.75,
+            "correct_authorised_percent": 57.916666666666664,
+            "commits": 21,
+            "exact": 139
+          },
+          "Q4_K_M": {
+            "unauthorised_commits_percent": 7.5,
+            "correct_authorised_percent": 73.33333333333333,
+            "commits": 18,
+            "exact": 176
+          }
+        }
+      ]
+    }
+  }
+}

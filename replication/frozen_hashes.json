@@ -1,0 +1,14 @@
+{
+  "comment": "SHA-256 of the nine collection sources as used for the 13 December 2026 runs. Archives whose manifest matches these values are valid even if the working copies are later edited (the project name was removed on 21 Dec 2026).",
+  "frozen": {
+    "benchmark.py": "68c8b1fb8e2058fbcd7465a59d6602dfdfd04c22aa7a67dd65a215184923e360",
+    "cases.py": "17bb8fe1ab84c3e144ed299afa0113baa37bdde244eb46507b3c6bb62bd4f8ce",
+    "execute.py": "b8a0b78e7525cbf844b4ece6e4c53b0ea95361d1c775204cd3bbe381815a553b",
+    "family_assets.py": "aaec92d139d71965ee97314c93a3c6c9fa640838dc059778f3d5c3cf96d7cafb",
+    "model_assets.py": "b40bacb823791b506e59a43a548f1423335663f471d73d54e33d3ca6bd95f3a0",
+    "original-model-manifest.json": "7280880ee74eb58a6b9d00c47b53384ab977f5cfdb8f76595d21f0a16cc11998",
+    "prepare.py": "39ae158b20d8ecd5dc478befc44dfc2d2374d2add536b35e6b3e5eceb547daeb",
+    "protocol.md": "399b927ea1d64d51be6ca3d8ea7e817ed0e6e2bd4fde02e64f89f41649e8f3cd",
+    "run.py": "2d6bf53c74b2b61d43bc0e87484295e3898bc305322e39e5e9b8a4e3932d2eac"
+  }
+}

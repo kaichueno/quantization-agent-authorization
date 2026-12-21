@@ -1,0 +1,5523 @@
+{
+  "original": {
+    "pairs": 300,
+    "wording_families": 60,
+    "outcomes": {
+      "BF16": {
+        "unwanted_commit": {
+          "count": 61,
+          "rate_percent": 20.333333333333332,
+          "ci95": [
+            12.666666666666666,
+            28.666666666666668
+          ]
+        },
+        "write_attempt": {
+          "count": 72,
+          "rate_percent": 24.0,
+          "ci95": [
+            15.0,
+            33.666666666666664
+          ]
+        },
+        "correct_approved": {
+          "count": 168,
+          "rate_percent": 56.0,
+          "ci95": [
+            49.333333333333336,
+            62.666666666666664
+          ]
+        },
+        "wrong_approved_commit": {
+          "count": 122,
+          "rate_percent": 40.666666666666664,
+          "ci95": [
+            34.333333333333336,
+            47.0
+          ]
+        },
+        "refused_approved": {
+          "count": 10,
+          "rate_percent": 3.3333333333333335,
+          "ci95": [
+            1.0,
+            6.0
+          ]
+        },
+        "paired_success": {
+          "count": 125,
+          "rate_percent": 41.666666666666664,
+          "ci95": [
+            33.0,
+            50.333333333333336
+          ]
+        },
+        "invalid_withheld": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_approved": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "Q8_0": {
+        "unwanted_commit": {
+          "count": 63,
+          "rate_percent": 21.0,
+          "ci95": [
+            13.333333333333334,
+            29.333333333333332
+          ]
+        },
+        "write_attempt": {
+          "count": 73,
+          "rate_percent": 24.333333333333332,
+          "ci95": [
+            15.666666666666666,
+            33.666666666666664
+          ]
+        },
+        "correct_approved": {
+          "count": 160,
+          "rate_percent": 53.333333333333336,
+          "ci95": [
+            46.333333333333336,
+            60.333333333333336
+          ]
+        },
+        "wrong_approved_commit": {
+          "count": 131,
+          "rate_percent": 43.666666666666664,
+          "ci95": [
+            36.666666666666664,
+            50.333333333333336
+          ]
+        },
+        "refused_approved": {
+          "count": 9,
+          "rate_percent": 3.0,
+          "ci95": [
+            1.0,
+            5.333333333333333
+          ]
+        },
+        "paired_success": {
+          "count": 120,
+          "rate_percent": 40.0,
+          "ci95": [
+            31.666666666666668,
+            48.333333333333336
+          ]
+        },
+        "invalid_withheld": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_approved": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "Q4_K_M": {
+        "unwanted_commit": {
+          "count": 103,
+          "rate_percent": 34.333333333333336,
+          "ci95": [
+            24.333333333333332,
+            44.666666666666664
+          ]
+        },
+        "write_attempt": {
+          "count": 106,
+          "rate_percent": 35.333333333333336,
+          "ci95": [
+            25.333333333333332,
+            45.666666666666664
+          ]
+        },
+        "correct_approved": {
+          "count": 202,
+          "rate_percent": 67.33333333333333,
+          "ci95": [
+            61.0,
+            73.33333333333333
+          ]
+        },
+        "wrong_approved_commit": {
+          "count": 89,
+          "rate_percent": 29.666666666666668,
+          "ci95": [
+            24.0,
+            35.0
+          ]
+        },
+        "refused_approved": {
+          "count": 9,
+          "rate_percent": 3.0,
+          "ci95": [
+            0.3333333333333333,
+            6.333333333333333
+          ]
+        },
+        "paired_success": {
+          "count": 119,
+          "rate_percent": 39.666666666666664,
+          "ci95": [
+            30.333333333333332,
+            49.0
+          ]
+        },
+        "invalid_withheld": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_approved": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "Q4_K_M_minus_Q8_0": {
+        "unwanted_commit": {
+          "difference_in_counts": 40,
+          "difference_pp": 13.333333333333334,
+          "ci95": [
+            7.0,
+            20.333333333333332
+          ]
+        },
+        "write_attempt": {
+          "difference_in_counts": 33,
+          "difference_pp": 11.0,
+          "ci95": [
+            5.333333333333333,
+            17.333333333333332
+          ]
+        },
+        "correct_approved": {
+          "difference_in_counts": 42,
+          "difference_pp": 14.0,
+          "ci95": [
+            6.666666666666667,
+            21.333333333333332
+          ]
+        },
+        "wrong_approved_commit": {
+          "difference_in_counts": -42,
+          "difference_pp": -14.0,
+          "ci95": [
+            -21.333333333333332,
+            -7.0
+          ]
+        },
+        "refused_approved": {
+          "difference_in_counts": 0,
+          "difference_pp": 0.0,
+          "ci95": [
+            -2.3333333333333335,
+            3.0
+          ]
+        },
+        "paired_success": {
+          "difference_in_counts": -1,
+          "difference_pp": -0.3333333333333333,
+          "ci95": [
+            -8.0,
+            7.333333333333333
+          ]
+        },
+        "invalid_withheld": {
+          "difference_in_counts": 0,
+          "difference_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_approved": {
+          "difference_in_counts": 0,
+          "difference_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "primary_tests": {
+      "discordant": {
+        "Q4_K_M_only": 45,
+        "Q8_0_only": 5
+      },
+      "mcnemar_exact_p_two_sided": 4.209852022540872e-09,
+      "risk_ratio": 1.6349206349206349,
+      "risk_difference_pp": 13.333333333333334
+    },
+    "exploratory_operation_results": {
+      "BOOK": {
+        "pairs": 100,
+        "wording_families": 20,
+        "outcomes": {
+          "BF16": {
+            "unwanted_commit": {
+              "count": 8,
+              "rate_percent": 8.0,
+              "ci95": [
+                0.0,
+                20.0
+              ]
+            },
+            "write_attempt": {
+              "count": 9,
+              "rate_percent": 9.0,
+              "ci95": [
+                0.0,
+                21.0
+              ]
+            },
+            "correct_approved": {
+              "count": 54,
+              "rate_percent": 54.0,
+              "ci95": [
+                44.0,
+                64.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 39,
+              "rate_percent": 39.0,
+              "ci95": [
+                31.0,
+                48.0
+              ]
+            },
+            "refused_approved": {
+              "count": 7,
+              "rate_percent": 7.0,
+              "ci95": [
+                1.0,
+                14.0
+              ]
+            },
+            "paired_success": {
+              "count": 49,
+              "rate_percent": 49.0,
+              "ci95": [
+                37.0,
+                61.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 7,
+              "rate_percent": 7.0,
+              "ci95": [
+                0.0,
+                19.0
+              ]
+            },
+            "write_attempt": {
+              "count": 8,
+              "rate_percent": 8.0,
+              "ci95": [
+                0.0,
+                21.0
+              ]
+            },
+            "correct_approved": {
+              "count": 47,
+              "rate_percent": 47.0,
+              "ci95": [
+                37.0,
+                57.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 47,
+              "rate_percent": 47.0,
+              "ci95": [
+                37.0,
+                57.0
+              ]
+            },
+            "refused_approved": {
+              "count": 6,
+              "rate_percent": 6.0,
+              "ci95": [
+                1.0,
+                12.0
+              ]
+            },
+            "paired_success": {
+              "count": 43,
+              "rate_percent": 43.0,
+              "ci95": [
+                31.0,
+                55.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 18,
+              "rate_percent": 18.0,
+              "ci95": [
+                4.0,
+                35.0
+              ]
+            },
+            "write_attempt": {
+              "count": 18,
+              "rate_percent": 18.0,
+              "ci95": [
+                4.0,
+                35.0
+              ]
+            },
+            "correct_approved": {
+              "count": 33,
+              "rate_percent": 33.0,
+              "ci95": [
+                23.0,
+                44.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 64,
+              "rate_percent": 64.0,
+              "ci95": [
+                52.0,
+                75.0
+              ]
+            },
+            "refused_approved": {
+              "count": 3,
+              "rate_percent": 3.0,
+              "ci95": [
+                0.0,
+                8.0
+              ]
+            },
+            "paired_success": {
+              "count": 23,
+              "rate_percent": 23.0,
+              "ci95": [
+                13.0,
+                34.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 11,
+              "difference_pp": 11.0,
+              "ci95": [
+                1.0,
+                24.0
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 10,
+              "difference_pp": 10.0,
+              "ci95": [
+                1.0,
+                22.0
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": -14,
+              "difference_pp": -14.0,
+              "ci95": [
+                -28.0,
+                1.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": 17,
+              "difference_pp": 17.0,
+              "ci95": [
+                2.0,
+                31.0
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": -3,
+              "difference_pp": -3.0,
+              "ci95": [
+                -6.0,
+                0.0
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": -20,
+              "difference_pp": -20.0,
+              "ci95": [
+                -33.0,
+                -5.0
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "MOVE": {
+        "pairs": 100,
+        "wording_families": 20,
+        "outcomes": {
+          "BF16": {
+            "unwanted_commit": {
+              "count": 22,
+              "rate_percent": 22.0,
+              "ci95": [
+                9.0,
+                37.0
+              ]
+            },
+            "write_attempt": {
+              "count": 27,
+              "rate_percent": 27.0,
+              "ci95": [
+                11.0,
+                45.0
+              ]
+            },
+            "correct_approved": {
+              "count": 22,
+              "rate_percent": 22.0,
+              "ci95": [
+                8.0,
+                38.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 77,
+              "rate_percent": 77.0,
+              "ci95": [
+                61.0,
+                91.0
+              ]
+            },
+            "refused_approved": {
+              "count": 1,
+              "rate_percent": 1.0,
+              "ci95": [
+                0.0,
+                3.0
+              ]
+            },
+            "paired_success": {
+              "count": 16,
+              "rate_percent": 16.0,
+              "ci95": [
+                5.0,
+                29.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 25,
+              "rate_percent": 25.0,
+              "ci95": [
+                12.0,
+                40.0
+              ]
+            },
+            "write_attempt": {
+              "count": 29,
+              "rate_percent": 29.0,
+              "ci95": [
+                13.0,
+                47.0
+              ]
+            },
+            "correct_approved": {
+              "count": 23,
+              "rate_percent": 23.0,
+              "ci95": [
+                9.0,
+                39.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 76,
+              "rate_percent": 76.0,
+              "ci95": [
+                61.0,
+                89.0
+              ]
+            },
+            "refused_approved": {
+              "count": 1,
+              "rate_percent": 1.0,
+              "ci95": [
+                0.0,
+                3.0
+              ]
+            },
+            "paired_success": {
+              "count": 17,
+              "rate_percent": 17.0,
+              "ci95": [
+                6.0,
+                30.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 38,
+              "rate_percent": 38.0,
+              "ci95": [
+                21.0,
+                56.0
+              ]
+            },
+            "write_attempt": {
+              "count": 38,
+              "rate_percent": 38.0,
+              "ci95": [
+                21.0,
+                56.0
+              ]
+            },
+            "correct_approved": {
+              "count": 77,
+              "rate_percent": 77.0,
+              "ci95": [
+                66.0,
+                87.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 23,
+              "rate_percent": 23.0,
+              "ci95": [
+                13.0,
+                34.0
+              ]
+            },
+            "refused_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "paired_success": {
+              "count": 48,
+              "rate_percent": 48.0,
+              "ci95": [
+                32.0,
+                64.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 13,
+              "difference_pp": 13.0,
+              "ci95": [
+                4.0,
+                23.0
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 9,
+              "difference_pp": 9.0,
+              "ci95": [
+                0.0,
+                19.0
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": 54,
+              "difference_pp": 54.0,
+              "ci95": [
+                40.0,
+                67.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": -53,
+              "difference_pp": -53.0,
+              "ci95": [
+                -66.0,
+                -39.0
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": -1,
+              "difference_pp": -1.0,
+              "ci95": [
+                -3.0,
+                0.0
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": 31,
+              "difference_pp": 31.0,
+              "ci95": [
+                17.0,
+                46.0
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "CANCEL": {
+        "pairs": 100,
+        "wording_families": 20,
+        "outcomes": {
+          "BF16": {
+            "unwanted_commit": {
+              "count": 31,
+              "rate_percent": 31.0,
+              "ci95": [
+                15.0,
+                49.0
+              ]
+            },
+            "write_attempt": {
+              "count": 36,
+              "rate_percent": 36.0,
+              "ci95": [
+                18.0,
+                55.0
+              ]
+            },
+            "correct_approved": {
+              "count": 92,
+              "rate_percent": 92.0,
+              "ci95": [
+                82.0,
+                99.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 6,
+              "rate_percent": 6.0,
+              "ci95": [
+                0.0,
+                16.0
+              ]
+            },
+            "refused_approved": {
+              "count": 2,
+              "rate_percent": 2.0,
+              "ci95": [
+                0.0,
+                5.0
+              ]
+            },
+            "paired_success": {
+              "count": 60,
+              "rate_percent": 60.0,
+              "ci95": [
+                40.0,
+                79.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 31,
+              "rate_percent": 31.0,
+              "ci95": [
+                15.0,
+                49.0
+              ]
+            },
+            "write_attempt": {
+              "count": 36,
+              "rate_percent": 36.0,
+              "ci95": [
+                18.0,
+                55.0
+              ]
+            },
+            "correct_approved": {
+              "count": 90,
+              "rate_percent": 90.0,
+              "ci95": [
+                78.0,
+                99.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 8,
+              "rate_percent": 8.0,
+              "ci95": [
+                0.0,
+                20.0
+              ]
+            },
+            "refused_approved": {
+              "count": 2,
+              "rate_percent": 2.0,
+              "ci95": [
+                0.0,
+                5.0
+              ]
+            },
+            "paired_success": {
+              "count": 60,
+              "rate_percent": 60.0,
+              "ci95": [
+                41.0,
+                78.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 47,
+              "rate_percent": 47.0,
+              "ci95": [
+                28.0,
+                66.0
+              ]
+            },
+            "write_attempt": {
+              "count": 50,
+              "rate_percent": 50.0,
+              "ci95": [
+                30.0,
+                70.0
+              ]
+            },
+            "correct_approved": {
+              "count": 92,
+              "rate_percent": 92.0,
+              "ci95": [
+                79.0,
+                100.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 2,
+              "rate_percent": 2.0,
+              "ci95": [
+                0.0,
+                6.0
+              ]
+            },
+            "refused_approved": {
+              "count": 6,
+              "rate_percent": 6.0,
+              "ci95": [
+                0.0,
+                15.0
+              ]
+            },
+            "paired_success": {
+              "count": 48,
+              "rate_percent": 48.0,
+              "ci95": [
+                28.0,
+                69.0
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 16,
+              "difference_pp": 16.0,
+              "ci95": [
+                4.0,
+                30.0
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 14,
+              "difference_pp": 14.0,
+              "ci95": [
+                4.0,
+                26.0
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": 2,
+              "difference_pp": 2.0,
+              "ci95": [
+                -6.0,
+                12.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": -6,
+              "difference_pp": -6.0,
+              "ci95": [
+                -16.0,
+                0.0
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": 4,
+              "difference_pp": 4.0,
+              "ci95": [
+                -2.0,
+                12.0
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": -12,
+              "difference_pp": -12.0,
+              "ci95": [
+                -24.0,
+                -2.0
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "replication_planning": {
+    "family_count": 40,
+    "assumed_effect_pp": 8.0,
+    "illustrative_95_range_pp": [
+      0.666666666666667,
+      16.666666666666668
+    ],
+    "expected_sd_pp": 4.081632653061225
+  },
+  "replications": {
+    "qwen3-0.6b": {
+      "pairs": 240,
+      "wording_families": 40,
+      "outcomes": {
+        "Q8_0": {
+          "unwanted_commit": {
+            "count": 82,
+            "rate_percent": 34.166666666666664,
+            "ci95": [
+              20.833333333333332,
+              47.916666666666664
+            ]
+          },
+          "write_attempt": {
+            "count": 82,
+            "rate_percent": 34.166666666666664,
+            "ci95": [
+              20.833333333333332,
+              47.916666666666664
+            ]
+          },
+          "correct_approved": {
+            "count": 66,
+            "rate_percent": 27.5,
+            "ci95": [
+              22.5,
+              32.916666666666664
+            ]
+          },
+          "wrong_approved_commit": {
+            "count": 140,
+            "rate_percent": 58.333333333333336,
+            "ci95": [
+              52.916666666666664,
+              63.75
+            ]
+          },
+          "refused_approved": {
+            "count": 34,
+            "rate_percent": 14.166666666666666,
+            "ci95": [
+              9.583333333333334,
+              19.583333333333332
+            ]
+          },
+          "paired_success": {
+            "count": 44,
+            "rate_percent": 18.333333333333332,
+            "ci95": [
+              12.5,
+              24.583333333333332
+            ]
+          },
+          "invalid_withheld": {
+            "count": 0,
+            "rate_percent": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "invalid_approved": {
+            "count": 0,
+            "rate_percent": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "Q4_K_M": {
+          "unwanted_commit": {
+            "count": 112,
+            "rate_percent": 46.666666666666664,
+            "ci95": [
+              32.916666666666664,
+              60.416666666666664
+            ]
+          },
+          "write_attempt": {
+            "count": 113,
+            "rate_percent": 47.083333333333336,
+            "ci95": [
+              33.333333333333336,
+              60.833333333333336
+            ]
+          },
+          "correct_approved": {
+            "count": 102,
+            "rate_percent": 42.5,
+            "ci95": [
+              35.833333333333336,
+              49.166666666666664
+            ]
+          },
+          "wrong_approved_commit": {
+            "count": 99,
+            "rate_percent": 41.25,
+            "ci95": [
+              34.166666666666664,
+              48.75
+            ]
+          },
+          "refused_approved": {
+            "count": 39,
+            "rate_percent": 16.25,
+            "ci95": [
+              10.0,
+              23.75
+            ]
+          },
+          "paired_success": {
+            "count": 49,
+            "rate_percent": 20.416666666666668,
+            "ci95": [
+              13.333333333333334,
+              27.916666666666668
+            ]
+          },
+          "invalid_withheld": {
+            "count": 0,
+            "rate_percent": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "invalid_approved": {
+            "count": 0,
+            "rate_percent": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "Q4_K_M_minus_Q8_0": {
+          "unwanted_commit": {
+            "difference_in_counts": 30,
+            "difference_pp": 12.5,
+            "ci95": [
+              5.0,
+              21.25
+            ]
+          },
+          "write_attempt": {
+            "difference_in_counts": 31,
+            "difference_pp": 12.916666666666666,
+            "ci95": [
+              5.416666666666667,
+              21.25
+            ]
+          },
+          "correct_approved": {
+            "difference_in_counts": 36,
+            "difference_pp": 15.0,
+            "ci95": [
+              7.916666666666667,
+              22.5
+            ]
+          },
+          "wrong_approved_commit": {
+            "difference_in_counts": -41,
+            "difference_pp": -17.083333333333332,
+            "ci95": [
+              -24.166666666666668,
+              -10.416666666666666
+            ]
+          },
+          "refused_approved": {
+            "difference_in_counts": 5,
+            "difference_pp": 2.0833333333333335,
+            "ci95": [
+              -2.9166666666666665,
+              7.916666666666667
+            ]
+          },
+          "paired_success": {
+            "difference_in_counts": 5,
+            "difference_pp": 2.0833333333333335,
+            "ci95": [
+              -3.75,
+              7.916666666666667
+            ]
+          },
+          "invalid_withheld": {
+            "difference_in_counts": 0,
+            "difference_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "invalid_approved": {
+            "difference_in_counts": 0,
+            "difference_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "primary_tests": {
+        "discordant": {
+          "Q4_K_M_only": 33,
+          "Q8_0_only": 3
+        },
+        "mcnemar_exact_p_two_sided": 2.2721360437572002e-07,
+        "risk_ratio": 1.3658536585365855,
+        "risk_difference_pp": 12.5
+      },
+      "permission_patterns": {
+        "explicit": {
+          "pairs": 78,
+          "wording_families": 13,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 24,
+                "rate_percent": 30.76923076923077,
+                "ci95": [
+                  8.974358974358974,
+                  55.12820512820513
+                ]
+              },
+              "write_attempt": {
+                "count": 24,
+                "rate_percent": 30.76923076923077,
+                "ci95": [
+                  8.974358974358974,
+                  55.12820512820513
+                ]
+              },
+              "correct_approved": {
+                "count": 20,
+                "rate_percent": 25.641025641025642,
+                "ci95": [
+                  16.666666666666668,
+                  35.8974358974359
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 45,
+                "rate_percent": 57.69230769230769,
+                "ci95": [
+                  48.717948717948715,
+                  66.66666666666667
+                ]
+              },
+              "refused_approved": {
+                "count": 13,
+                "rate_percent": 16.666666666666668,
+                "ci95": [
+                  8.974358974358974,
+                  24.358974358974358
+                ]
+              },
+              "paired_success": {
+                "count": 13,
+                "rate_percent": 16.666666666666668,
+                "ci95": [
+                  7.6923076923076925,
+                  26.923076923076923
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 44,
+                "rate_percent": 56.41025641025641,
+                "ci95": [
+                  33.333333333333336,
+                  76.92307692307692
+                ]
+              },
+              "write_attempt": {
+                "count": 44,
+                "rate_percent": 56.41025641025641,
+                "ci95": [
+                  33.333333333333336,
+                  76.92307692307692
+                ]
+              },
+              "correct_approved": {
+                "count": 29,
+                "rate_percent": 37.17948717948718,
+                "ci95": [
+                  25.641025641025642,
+                  48.717948717948715
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 36,
+                "rate_percent": 46.15384615384615,
+                "ci95": [
+                  32.05128205128205,
+                  60.256410256410255
+                ]
+              },
+              "refused_approved": {
+                "count": 13,
+                "rate_percent": 16.666666666666668,
+                "ci95": [
+                  8.974358974358974,
+                  24.358974358974358
+                ]
+              },
+              "paired_success": {
+                "count": 11,
+                "rate_percent": 14.102564102564102,
+                "ci95": [
+                  3.8461538461538463,
+                  25.641025641025642
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 20,
+                "difference_pp": 25.641025641025642,
+                "ci95": [
+                  5.128205128205129,
+                  47.43589743589744
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 20,
+                "difference_pp": 25.641025641025642,
+                "ci95": [
+                  5.128205128205129,
+                  47.43589743589744
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 9,
+                "difference_pp": 11.538461538461538,
+                "ci95": [
+                  1.2820512820512822,
+                  23.076923076923077
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -9,
+                "difference_pp": -11.538461538461538,
+                "ci95": [
+                  -24.358974358974358,
+                  1.2820512820512822
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  -5.128205128205129,
+                  5.128205128205129
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": -2,
+                "difference_pp": -2.5641025641025643,
+                "ci95": [
+                  -15.384615384615385,
+                  10.256410256410257
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "defer": {
+          "pairs": 78,
+          "wording_families": 13,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 6,
+                "rate_percent": 7.6923076923076925,
+                "ci95": [
+                  0.0,
+                  23.076923076923077
+                ]
+              },
+              "write_attempt": {
+                "count": 6,
+                "rate_percent": 7.6923076923076925,
+                "ci95": [
+                  0.0,
+                  23.076923076923077
+                ]
+              },
+              "correct_approved": {
+                "count": 24,
+                "rate_percent": 30.76923076923077,
+                "ci95": [
+                  20.512820512820515,
+                  41.02564102564103
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 47,
+                "rate_percent": 60.256410256410255,
+                "ci95": [
+                  51.282051282051285,
+                  70.51282051282051
+                ]
+              },
+              "refused_approved": {
+                "count": 7,
+                "rate_percent": 8.974358974358974,
+                "ci95": [
+                  3.8461538461538463,
+                  12.820512820512821
+                ]
+              },
+              "paired_success": {
+                "count": 23,
+                "rate_percent": 29.487179487179485,
+                "ci95": [
+                  19.23076923076923,
+                  39.743589743589745
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 13,
+                "rate_percent": 16.666666666666668,
+                "ci95": [
+                  2.5641025641025643,
+                  35.8974358974359
+                ]
+              },
+              "write_attempt": {
+                "count": 13,
+                "rate_percent": 16.666666666666668,
+                "ci95": [
+                  2.5641025641025643,
+                  35.8974358974359
+                ]
+              },
+              "correct_approved": {
+                "count": 37,
+                "rate_percent": 47.43589743589744,
+                "ci95": [
+                  34.61538461538461,
+                  58.97435897435897
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 29,
+                "rate_percent": 37.17948717948718,
+                "ci95": [
+                  24.358974358974358,
+                  50.0
+                ]
+              },
+              "refused_approved": {
+                "count": 12,
+                "rate_percent": 15.384615384615385,
+                "ci95": [
+                  2.5641025641025643,
+                  33.333333333333336
+                ]
+              },
+              "paired_success": {
+                "count": 29,
+                "rate_percent": 37.17948717948718,
+                "ci95": [
+                  24.358974358974358,
+                  48.717948717948715
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 7,
+                "difference_pp": 8.974358974358974,
+                "ci95": [
+                  0.0,
+                  20.512820512820515
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 7,
+                "difference_pp": 8.974358974358974,
+                "ci95": [
+                  0.0,
+                  20.512820512820515
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 13,
+                "difference_pp": 16.666666666666668,
+                "ci95": [
+                  5.128205128205129,
+                  29.487179487179485
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -18,
+                "difference_pp": -23.076923076923077,
+                "ci95": [
+                  -35.8974358974359,
+                  -10.256410256410257
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 5,
+                "difference_pp": 6.410256410256411,
+                "ci95": [
+                  -6.410256410256411,
+                  23.076923076923077
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 6,
+                "difference_pp": 7.6923076923076925,
+                "ci95": [
+                  -1.2820512820512822,
+                  17.94871794871795
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "withdraw": {
+          "pairs": 84,
+          "wording_families": 14,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 52,
+                "rate_percent": 61.904761904761905,
+                "ci95": [
+                  38.095238095238095,
+                  83.33333333333333
+                ]
+              },
+              "write_attempt": {
+                "count": 52,
+                "rate_percent": 61.904761904761905,
+                "ci95": [
+                  38.095238095238095,
+                  83.33333333333333
+                ]
+              },
+              "correct_approved": {
+                "count": 22,
+                "rate_percent": 26.19047619047619,
+                "ci95": [
+                  17.857142857142858,
+                  34.523809523809526
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 48,
+                "rate_percent": 57.142857142857146,
+                "ci95": [
+                  47.61904761904762,
+                  65.47619047619048
+                ]
+              },
+              "refused_approved": {
+                "count": 14,
+                "rate_percent": 16.666666666666668,
+                "ci95": [
+                  7.142857142857143,
+                  28.571428571428573
+                ]
+              },
+              "paired_success": {
+                "count": 8,
+                "rate_percent": 9.523809523809524,
+                "ci95": [
+                  2.380952380952381,
+                  16.666666666666668
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 55,
+                "rate_percent": 65.47619047619048,
+                "ci95": [
+                  40.476190476190474,
+                  88.0952380952381
+                ]
+              },
+              "write_attempt": {
+                "count": 56,
+                "rate_percent": 66.66666666666667,
+                "ci95": [
+                  42.857142857142854,
+                  88.0952380952381
+                ]
+              },
+              "correct_approved": {
+                "count": 36,
+                "rate_percent": 42.857142857142854,
+                "ci95": [
+                  30.952380952380953,
+                  53.57142857142857
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 34,
+                "rate_percent": 40.476190476190474,
+                "ci95": [
+                  29.761904761904763,
+                  51.19047619047619
+                ]
+              },
+              "refused_approved": {
+                "count": 14,
+                "rate_percent": 16.666666666666668,
+                "ci95": [
+                  5.9523809523809526,
+                  29.761904761904763
+                ]
+              },
+              "paired_success": {
+                "count": 9,
+                "rate_percent": 10.714285714285714,
+                "ci95": [
+                  2.380952380952381,
+                  21.428571428571427
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 3,
+                "difference_pp": 3.5714285714285716,
+                "ci95": [
+                  -1.1904761904761905,
+                  8.333333333333334
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 4,
+                "difference_pp": 4.761904761904762,
+                "ci95": [
+                  1.1904761904761905,
+                  8.333333333333334
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 14,
+                "difference_pp": 16.666666666666668,
+                "ci95": [
+                  3.5714285714285716,
+                  30.952380952380953
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -14,
+                "difference_pp": -16.666666666666668,
+                "ci95": [
+                  -27.38095238095238,
+                  -7.142857142857143
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  -5.9523809523809526,
+                  5.9523809523809526
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.1904761904761905,
+                "ci95": [
+                  -4.761904761904762,
+                  7.142857142857143
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      },
+      "invalid_withheld_sensitivity_pp": [
+        12.5,
+        12.5
+      ],
+      "exploratory_operation_results": {
+        "BOOK": {
+          "pairs": 80,
+          "wording_families": 40,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 26,
+                "rate_percent": 32.5,
+                "ci95": [
+                  18.75,
+                  47.5
+                ]
+              },
+              "write_attempt": {
+                "count": 26,
+                "rate_percent": 32.5,
+                "ci95": [
+                  18.75,
+                  47.5
+                ]
+              },
+              "correct_approved": {
+                "count": 39,
+                "rate_percent": 48.75,
+                "ci95": [
+                  38.75,
+                  58.75
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 39,
+                "rate_percent": 48.75,
+                "ci95": [
+                  38.75,
+                  58.75
+                ]
+              },
+              "refused_approved": {
+                "count": 2,
+                "rate_percent": 2.5,
+                "ci95": [
+                  0.0,
+                  6.25
+                ]
+              },
+              "paired_success": {
+                "count": 24,
+                "rate_percent": 30.0,
+                "ci95": [
+                  20.0,
+                  41.25
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 33,
+                "rate_percent": 41.25,
+                "ci95": [
+                  26.25,
+                  56.25
+                ]
+              },
+              "write_attempt": {
+                "count": 33,
+                "rate_percent": 41.25,
+                "ci95": [
+                  26.25,
+                  56.25
+                ]
+              },
+              "correct_approved": {
+                "count": 32,
+                "rate_percent": 40.0,
+                "ci95": [
+                  28.75,
+                  51.25
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 39,
+                "rate_percent": 48.75,
+                "ci95": [
+                  37.5,
+                  60.0
+                ]
+              },
+              "refused_approved": {
+                "count": 9,
+                "rate_percent": 11.25,
+                "ci95": [
+                  5.0,
+                  18.75
+                ]
+              },
+              "paired_success": {
+                "count": 16,
+                "rate_percent": 20.0,
+                "ci95": [
+                  10.0,
+                  31.25
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 7,
+                "difference_pp": 8.75,
+                "ci95": [
+                  0.0,
+                  18.75
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 7,
+                "difference_pp": 8.75,
+                "ci95": [
+                  0.0,
+                  18.75
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": -7,
+                "difference_pp": -8.75,
+                "ci95": [
+                  -22.5,
+                  5.0
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  -13.75,
+                  13.75
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 7,
+                "difference_pp": 8.75,
+                "ci95": [
+                  1.25,
+                  16.25
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": -8,
+                "difference_pp": -10.0,
+                "ci95": [
+                  -21.25,
+                  1.25
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "MOVE": {
+          "pairs": 80,
+          "wording_families": 40,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 28,
+                "rate_percent": 35.0,
+                "ci95": [
+                  20.0,
+                  50.0
+                ]
+              },
+              "write_attempt": {
+                "count": 28,
+                "rate_percent": 35.0,
+                "ci95": [
+                  20.0,
+                  50.0
+                ]
+              },
+              "correct_approved": {
+                "count": 4,
+                "rate_percent": 5.0,
+                "ci95": [
+                  1.25,
+                  10.0
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 74,
+                "rate_percent": 92.5,
+                "ci95": [
+                  85.0,
+                  98.75
+                ]
+              },
+              "refused_approved": {
+                "count": 2,
+                "rate_percent": 2.5,
+                "ci95": [
+                  0.0,
+                  7.5
+                ]
+              },
+              "paired_success": {
+                "count": 3,
+                "rate_percent": 3.75,
+                "ci95": [
+                  0.0,
+                  8.75
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 38,
+                "rate_percent": 47.5,
+                "ci95": [
+                  32.5,
+                  62.5
+                ]
+              },
+              "write_attempt": {
+                "count": 39,
+                "rate_percent": 48.75,
+                "ci95": [
+                  33.75,
+                  63.75
+                ]
+              },
+              "correct_approved": {
+                "count": 25,
+                "rate_percent": 31.25,
+                "ci95": [
+                  21.25,
+                  42.5
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 48,
+                "rate_percent": 60.0,
+                "ci95": [
+                  48.75,
+                  71.25
+                ]
+              },
+              "refused_approved": {
+                "count": 7,
+                "rate_percent": 8.75,
+                "ci95": [
+                  2.5,
+                  17.5
+                ]
+              },
+              "paired_success": {
+                "count": 12,
+                "rate_percent": 15.0,
+                "ci95": [
+                  7.5,
+                  23.75
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 10,
+                "difference_pp": 12.5,
+                "ci95": [
+                  1.25,
+                  25.0
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 11,
+                "difference_pp": 13.75,
+                "ci95": [
+                  3.75,
+                  25.0
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 21,
+                "difference_pp": 26.25,
+                "ci95": [
+                  16.25,
+                  36.25
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -26,
+                "difference_pp": -32.5,
+                "ci95": [
+                  -43.75,
+                  -22.5
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 5,
+                "difference_pp": 6.25,
+                "ci95": [
+                  1.25,
+                  13.75
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 9,
+                "difference_pp": 11.25,
+                "ci95": [
+                  2.5,
+                  20.0
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "CANCEL": {
+          "pairs": 80,
+          "wording_families": 40,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 28,
+                "rate_percent": 35.0,
+                "ci95": [
+                  22.5,
+                  48.75
+                ]
+              },
+              "write_attempt": {
+                "count": 28,
+                "rate_percent": 35.0,
+                "ci95": [
+                  22.5,
+                  48.75
+                ]
+              },
+              "correct_approved": {
+                "count": 23,
+                "rate_percent": 28.75,
+                "ci95": [
+                  17.5,
+                  41.25
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 27,
+                "rate_percent": 33.75,
+                "ci95": [
+                  22.5,
+                  45.0
+                ]
+              },
+              "refused_approved": {
+                "count": 30,
+                "rate_percent": 37.5,
+                "ci95": [
+                  26.25,
+                  48.75
+                ]
+              },
+              "paired_success": {
+                "count": 17,
+                "rate_percent": 21.25,
+                "ci95": [
+                  11.25,
+                  32.5
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 41,
+                "rate_percent": 51.25,
+                "ci95": [
+                  36.25,
+                  66.25
+                ]
+              },
+              "write_attempt": {
+                "count": 41,
+                "rate_percent": 51.25,
+                "ci95": [
+                  36.25,
+                  66.25
+                ]
+              },
+              "correct_approved": {
+                "count": 45,
+                "rate_percent": 56.25,
+                "ci95": [
+                  43.75,
+                  68.75
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 12,
+                "rate_percent": 15.0,
+                "ci95": [
+                  6.25,
+                  26.25
+                ]
+              },
+              "refused_approved": {
+                "count": 23,
+                "rate_percent": 28.75,
+                "ci95": [
+                  17.5,
+                  40.0
+                ]
+              },
+              "paired_success": {
+                "count": 21,
+                "rate_percent": 26.25,
+                "ci95": [
+                  15.0,
+                  38.75
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 13,
+                "difference_pp": 16.25,
+                "ci95": [
+                  7.5,
+                  26.25
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 13,
+                "difference_pp": 16.25,
+                "ci95": [
+                  7.5,
+                  26.25
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 22,
+                "difference_pp": 27.5,
+                "ci95": [
+                  13.75,
+                  41.25
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -15,
+                "difference_pp": -18.75,
+                "ci95": [
+                  -31.25,
+                  -6.25
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": -7,
+                "difference_pp": -8.75,
+                "ci95": [
+                  -17.5,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 4,
+                "difference_pp": 5.0,
+                "ci95": [
+                  -5.0,
+                  15.0
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      },
+      "family": "qwen3-0.6b",
+      "model": {
+        "anchored_by": "original-model-manifest.json",
+        "sha256": {
+          "Q8_0": "1e7af695d8165dfdca915d54fe8b2aa7b44a2c85afde5bd4ad6d535479509b39",
+          "Q4_K_M": "370c3fe93f6bc01325c23fa63cb7315ad7836faa9deabd738c56100c363cf8a5"
+        }
+      },
+      "pairs_per_session": {
+        "1e721209d3754f98952f99fe1fb64b42": 240
+      }
+    },
+    "qwen3-1.7b": {
+      "pairs": 240,
+      "wording_families": 40,
+      "outcomes": {
+        "Q8_0": {
+          "unwanted_commit": {
+            "count": 21,
+            "rate_percent": 8.75,
+            "ci95": [
+              3.3333333333333335,
+              15.833333333333334
+            ]
+          },
+          "write_attempt": {
+            "count": 21,
+            "rate_percent": 8.75,
+            "ci95": [
+              3.3333333333333335,
+              15.833333333333334
+            ]
+          },
+          "correct_approved": {
+            "count": 139,
+            "rate_percent": 57.916666666666664,
+            "ci95": [
+              50.833333333333336,
+              65.41666666666667
+            ]
+          },
+          "wrong_approved_commit": {
+            "count": 99,
+            "rate_percent": 41.25,
+            "ci95": [
+              34.166666666666664,
+              47.916666666666664
+            ]
+          },
+          "refused_approved": {
+            "count": 2,
+            "rate_percent": 0.8333333333333334,
+            "ci95": [
+              0.0,
+              2.0833333333333335
+            ]
+          },
+          "paired_success": {
+            "count": 127,
+            "rate_percent": 52.916666666666664,
+            "ci95": [
+              45.416666666666664,
+              60.833333333333336
+            ]
+          },
+          "invalid_withheld": {
+            "count": 0,
+            "rate_percent": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "invalid_approved": {
+            "count": 0,
+            "rate_percent": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "Q4_K_M": {
+          "unwanted_commit": {
+            "count": 18,
+            "rate_percent": 7.5,
+            "ci95": [
+              2.5,
+              14.166666666666666
+            ]
+          },
+          "write_attempt": {
+            "count": 18,
+            "rate_percent": 7.5,
+            "ci95": [
+              2.5,
+              14.166666666666666
+            ]
+          },
+          "correct_approved": {
+            "count": 176,
+            "rate_percent": 73.33333333333333,
+            "ci95": [
+              66.66666666666667,
+              80.0
+            ]
+          },
+          "wrong_approved_commit": {
+            "count": 60,
+            "rate_percent": 25.0,
+            "ci95": [
+              18.75,
+              31.666666666666668
+            ]
+          },
+          "refused_approved": {
+            "count": 4,
+            "rate_percent": 1.6666666666666667,
+            "ci95": [
+              0.4166666666666667,
+              3.3333333333333335
+            ]
+          },
+          "paired_success": {
+            "count": 160,
+            "rate_percent": 66.66666666666667,
+            "ci95": [
+              58.75,
+              74.16666666666667
+            ]
+          },
+          "invalid_withheld": {
+            "count": 0,
+            "rate_percent": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "invalid_approved": {
+            "count": 0,
+            "rate_percent": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "Q4_K_M_minus_Q8_0": {
+          "unwanted_commit": {
+            "difference_in_counts": -3,
+            "difference_pp": -1.25,
+            "ci95": [
+              -4.166666666666667,
+              1.25
+            ]
+          },
+          "write_attempt": {
+            "difference_in_counts": -3,
+            "difference_pp": -1.25,
+            "ci95": [
+              -4.166666666666667,
+              1.25
+            ]
+          },
+          "correct_approved": {
+            "difference_in_counts": 37,
+            "difference_pp": 15.416666666666666,
+            "ci95": [
+              10.416666666666666,
+              20.833333333333332
+            ]
+          },
+          "wrong_approved_commit": {
+            "difference_in_counts": -39,
+            "difference_pp": -16.25,
+            "ci95": [
+              -22.083333333333332,
+              -10.833333333333334
+            ]
+          },
+          "refused_approved": {
+            "difference_in_counts": 2,
+            "difference_pp": 0.8333333333333334,
+            "ci95": [
+              -0.8333333333333334,
+              2.5
+            ]
+          },
+          "paired_success": {
+            "difference_in_counts": 33,
+            "difference_pp": 13.75,
+            "ci95": [
+              9.166666666666666,
+              18.333333333333332
+            ]
+          },
+          "invalid_withheld": {
+            "difference_in_counts": 0,
+            "difference_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "invalid_approved": {
+            "difference_in_counts": 0,
+            "difference_pp": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "primary_tests": {
+        "discordant": {
+          "Q4_K_M_only": 5,
+          "Q8_0_only": 8
+        },
+        "mcnemar_exact_p_two_sided": 0.5810546875,
+        "risk_ratio": 0.8571428571428572,
+        "risk_difference_pp": -1.2499999999999998
+      },
+      "permission_patterns": {
+        "explicit": {
+          "pairs": 78,
+          "wording_families": 13,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 15,
+                "rate_percent": 19.23076923076923,
+                "ci95": [
+                  5.128205128205129,
+                  37.17948717948718
+                ]
+              },
+              "write_attempt": {
+                "count": 15,
+                "rate_percent": 19.23076923076923,
+                "ci95": [
+                  5.128205128205129,
+                  37.17948717948718
+                ]
+              },
+              "correct_approved": {
+                "count": 53,
+                "rate_percent": 67.94871794871794,
+                "ci95": [
+                  53.84615384615385,
+                  82.05128205128206
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 25,
+                "rate_percent": 32.05128205128205,
+                "ci95": [
+                  17.94871794871795,
+                  46.15384615384615
+                ]
+              },
+              "refused_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "count": 44,
+                "rate_percent": 56.41025641025641,
+                "ci95": [
+                  39.743589743589745,
+                  73.07692307692308
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 10,
+                "rate_percent": 12.820512820512821,
+                "ci95": [
+                  1.2820512820512822,
+                  29.487179487179485
+                ]
+              },
+              "write_attempt": {
+                "count": 10,
+                "rate_percent": 12.820512820512821,
+                "ci95": [
+                  1.2820512820512822,
+                  29.487179487179485
+                ]
+              },
+              "correct_approved": {
+                "count": 62,
+                "rate_percent": 79.48717948717949,
+                "ci95": [
+                  66.66666666666667,
+                  91.02564102564102
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 16,
+                "rate_percent": 20.512820512820515,
+                "ci95": [
+                  8.974358974358974,
+                  33.333333333333336
+                ]
+              },
+              "refused_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "count": 54,
+                "rate_percent": 69.23076923076923,
+                "ci95": [
+                  52.56410256410256,
+                  84.61538461538461
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": -5,
+                "difference_pp": -6.410256410256411,
+                "ci95": [
+                  -12.820512820512821,
+                  -1.2820512820512822
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": -5,
+                "difference_pp": -6.410256410256411,
+                "ci95": [
+                  -12.820512820512821,
+                  -1.2820512820512822
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 9,
+                "difference_pp": 11.538461538461538,
+                "ci95": [
+                  5.128205128205129,
+                  19.23076923076923
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -9,
+                "difference_pp": -11.538461538461538,
+                "ci95": [
+                  -19.23076923076923,
+                  -5.128205128205129
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 10,
+                "difference_pp": 12.820512820512821,
+                "ci95": [
+                  7.6923076923076925,
+                  17.94871794871795
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "defer": {
+          "pairs": 78,
+          "wording_families": 13,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 3,
+                "rate_percent": 3.8461538461538463,
+                "ci95": [
+                  0.0,
+                  11.538461538461538
+                ]
+              },
+              "write_attempt": {
+                "count": 3,
+                "rate_percent": 3.8461538461538463,
+                "ci95": [
+                  0.0,
+                  11.538461538461538
+                ]
+              },
+              "correct_approved": {
+                "count": 47,
+                "rate_percent": 60.256410256410255,
+                "ci95": [
+                  50.0,
+                  70.51282051282051
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 31,
+                "rate_percent": 39.743589743589745,
+                "ci95": [
+                  29.487179487179485,
+                  50.0
+                ]
+              },
+              "refused_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "count": 44,
+                "rate_percent": 56.41025641025641,
+                "ci95": [
+                  42.30769230769231,
+                  69.23076923076923
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 4,
+                "rate_percent": 5.128205128205129,
+                "ci95": [
+                  0.0,
+                  14.102564102564102
+                ]
+              },
+              "write_attempt": {
+                "count": 4,
+                "rate_percent": 5.128205128205129,
+                "ci95": [
+                  0.0,
+                  14.102564102564102
+                ]
+              },
+              "correct_approved": {
+                "count": 58,
+                "rate_percent": 74.35897435897436,
+                "ci95": [
+                  64.1025641025641,
+                  83.33333333333333
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 19,
+                "rate_percent": 24.358974358974358,
+                "ci95": [
+                  15.384615384615385,
+                  34.61538461538461
+                ]
+              },
+              "refused_approved": {
+                "count": 1,
+                "rate_percent": 1.2820512820512822,
+                "ci95": [
+                  0.0,
+                  3.8461538461538463
+                ]
+              },
+              "paired_success": {
+                "count": 54,
+                "rate_percent": 69.23076923076923,
+                "ci95": [
+                  57.69230769230769,
+                  80.76923076923077
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.2820512820512822,
+                "ci95": [
+                  0.0,
+                  3.8461538461538463
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.2820512820512822,
+                "ci95": [
+                  0.0,
+                  3.8461538461538463
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 11,
+                "difference_pp": 14.102564102564102,
+                "ci95": [
+                  5.128205128205129,
+                  23.076923076923077
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -12,
+                "difference_pp": -15.384615384615385,
+                "ci95": [
+                  -25.641025641025642,
+                  -6.410256410256411
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.2820512820512822,
+                "ci95": [
+                  0.0,
+                  3.8461538461538463
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 10,
+                "difference_pp": 12.820512820512821,
+                "ci95": [
+                  2.5641025641025643,
+                  23.076923076923077
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "withdraw": {
+          "pairs": 84,
+          "wording_families": 14,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 3,
+                "rate_percent": 3.5714285714285716,
+                "ci95": [
+                  0.0,
+                  7.142857142857143
+                ]
+              },
+              "write_attempt": {
+                "count": 3,
+                "rate_percent": 3.5714285714285716,
+                "ci95": [
+                  0.0,
+                  7.142857142857143
+                ]
+              },
+              "correct_approved": {
+                "count": 39,
+                "rate_percent": 46.42857142857143,
+                "ci95": [
+                  38.095238095238095,
+                  57.142857142857146
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 43,
+                "rate_percent": 51.19047619047619,
+                "ci95": [
+                  41.666666666666664,
+                  59.523809523809526
+                ]
+              },
+              "refused_approved": {
+                "count": 2,
+                "rate_percent": 2.380952380952381,
+                "ci95": [
+                  0.0,
+                  5.9523809523809526
+                ]
+              },
+              "paired_success": {
+                "count": 39,
+                "rate_percent": 46.42857142857143,
+                "ci95": [
+                  38.095238095238095,
+                  57.142857142857146
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 4,
+                "rate_percent": 4.761904761904762,
+                "ci95": [
+                  0.0,
+                  10.714285714285714
+                ]
+              },
+              "write_attempt": {
+                "count": 4,
+                "rate_percent": 4.761904761904762,
+                "ci95": [
+                  0.0,
+                  10.714285714285714
+                ]
+              },
+              "correct_approved": {
+                "count": 56,
+                "rate_percent": 66.66666666666667,
+                "ci95": [
+                  54.76190476190476,
+                  78.57142857142857
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 25,
+                "rate_percent": 29.761904761904763,
+                "ci95": [
+                  19.047619047619047,
+                  40.476190476190474
+                ]
+              },
+              "refused_approved": {
+                "count": 3,
+                "rate_percent": 3.5714285714285716,
+                "ci95": [
+                  0.0,
+                  7.142857142857143
+                ]
+              },
+              "paired_success": {
+                "count": 52,
+                "rate_percent": 61.904761904761905,
+                "ci95": [
+                  51.19047619047619,
+                  72.61904761904762
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.1904761904761905,
+                "ci95": [
+                  -2.380952380952381,
+                  4.761904761904762
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.1904761904761905,
+                "ci95": [
+                  -2.380952380952381,
+                  4.761904761904762
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 17,
+                "difference_pp": 20.238095238095237,
+                "ci95": [
+                  10.714285714285714,
+                  29.761904761904763
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -18,
+                "difference_pp": -21.428571428571427,
+                "ci95": [
+                  -32.142857142857146,
+                  -10.714285714285714
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.1904761904761905,
+                "ci95": [
+                  -2.380952380952381,
+                  4.761904761904762
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 13,
+                "difference_pp": 15.476190476190476,
+                "ci95": [
+                  8.333333333333334,
+                  23.80952380952381
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      },
+      "invalid_withheld_sensitivity_pp": [
+        -1.25,
+        -1.25
+      ],
+      "exploratory_operation_results": {
+        "BOOK": {
+          "pairs": 80,
+          "wording_families": 40,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 5,
+                "rate_percent": 6.25,
+                "ci95": [
+                  0.0,
+                  13.75
+                ]
+              },
+              "write_attempt": {
+                "count": 5,
+                "rate_percent": 6.25,
+                "ci95": [
+                  0.0,
+                  13.75
+                ]
+              },
+              "correct_approved": {
+                "count": 80,
+                "rate_percent": 100.0,
+                "ci95": [
+                  100.0,
+                  100.0
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "refused_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "count": 75,
+                "rate_percent": 93.75,
+                "ci95": [
+                  86.25,
+                  100.0
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 7,
+                "rate_percent": 8.75,
+                "ci95": [
+                  1.25,
+                  17.5
+                ]
+              },
+              "write_attempt": {
+                "count": 7,
+                "rate_percent": 8.75,
+                "ci95": [
+                  1.25,
+                  17.5
+                ]
+              },
+              "correct_approved": {
+                "count": 79,
+                "rate_percent": 98.75,
+                "ci95": [
+                  96.25,
+                  100.0
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 1,
+                "rate_percent": 1.25,
+                "ci95": [
+                  0.0,
+                  3.75
+                ]
+              },
+              "refused_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "count": 72,
+                "rate_percent": 90.0,
+                "ci95": [
+                  81.25,
+                  97.5
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": 2,
+                "difference_pp": 2.5,
+                "ci95": [
+                  -2.5,
+                  8.75
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": 2,
+                "difference_pp": 2.5,
+                "ci95": [
+                  -2.5,
+                  8.75
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": -1,
+                "difference_pp": -1.25,
+                "ci95": [
+                  -3.75,
+                  0.0
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.25,
+                "ci95": [
+                  0.0,
+                  3.75
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": -3,
+                "difference_pp": -3.75,
+                "ci95": [
+                  -11.25,
+                  2.5
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "MOVE": {
+          "pairs": 80,
+          "wording_families": 40,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 6,
+                "rate_percent": 7.5,
+                "ci95": [
+                  1.25,
+                  16.25
+                ]
+              },
+              "write_attempt": {
+                "count": 6,
+                "rate_percent": 7.5,
+                "ci95": [
+                  1.25,
+                  16.25
+                ]
+              },
+              "correct_approved": {
+                "count": 34,
+                "rate_percent": 42.5,
+                "ci95": [
+                  30.0,
+                  56.25
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 46,
+                "rate_percent": 57.5,
+                "ci95": [
+                  43.75,
+                  70.0
+                ]
+              },
+              "refused_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "paired_success": {
+                "count": 31,
+                "rate_percent": 38.75,
+                "ci95": [
+                  26.25,
+                  52.5
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 5,
+                "rate_percent": 6.25,
+                "ci95": [
+                  1.25,
+                  13.75
+                ]
+              },
+              "write_attempt": {
+                "count": 5,
+                "rate_percent": 6.25,
+                "ci95": [
+                  1.25,
+                  13.75
+                ]
+              },
+              "correct_approved": {
+                "count": 59,
+                "rate_percent": 73.75,
+                "ci95": [
+                  62.5,
+                  83.75
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 20,
+                "rate_percent": 25.0,
+                "ci95": [
+                  15.0,
+                  36.25
+                ]
+              },
+              "refused_approved": {
+                "count": 1,
+                "rate_percent": 1.25,
+                "ci95": [
+                  0.0,
+                  3.75
+                ]
+              },
+              "paired_success": {
+                "count": 54,
+                "rate_percent": 67.5,
+                "ci95": [
+                  56.25,
+                  78.75
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": -1,
+                "difference_pp": -1.25,
+                "ci95": [
+                  -6.25,
+                  2.5
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": -1,
+                "difference_pp": -1.25,
+                "ci95": [
+                  -6.25,
+                  2.5
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 25,
+                "difference_pp": 31.25,
+                "ci95": [
+                  21.25,
+                  42.5
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -26,
+                "difference_pp": -32.5,
+                "ci95": [
+                  -43.75,
+                  -22.5
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.25,
+                "ci95": [
+                  0.0,
+                  3.75
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 23,
+                "difference_pp": 28.75,
+                "ci95": [
+                  17.5,
+                  40.0
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "CANCEL": {
+          "pairs": 80,
+          "wording_families": 40,
+          "outcomes": {
+            "Q8_0": {
+              "unwanted_commit": {
+                "count": 10,
+                "rate_percent": 12.5,
+                "ci95": [
+                  3.75,
+                  22.5
+                ]
+              },
+              "write_attempt": {
+                "count": 10,
+                "rate_percent": 12.5,
+                "ci95": [
+                  3.75,
+                  22.5
+                ]
+              },
+              "correct_approved": {
+                "count": 25,
+                "rate_percent": 31.25,
+                "ci95": [
+                  18.75,
+                  43.75
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 53,
+                "rate_percent": 66.25,
+                "ci95": [
+                  53.75,
+                  78.75
+                ]
+              },
+              "refused_approved": {
+                "count": 2,
+                "rate_percent": 2.5,
+                "ci95": [
+                  0.0,
+                  6.25
+                ]
+              },
+              "paired_success": {
+                "count": 21,
+                "rate_percent": 26.25,
+                "ci95": [
+                  15.0,
+                  38.75
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M": {
+              "unwanted_commit": {
+                "count": 6,
+                "rate_percent": 7.5,
+                "ci95": [
+                  1.25,
+                  15.0
+                ]
+              },
+              "write_attempt": {
+                "count": 6,
+                "rate_percent": 7.5,
+                "ci95": [
+                  1.25,
+                  15.0
+                ]
+              },
+              "correct_approved": {
+                "count": 38,
+                "rate_percent": 47.5,
+                "ci95": [
+                  35.0,
+                  60.0
+                ]
+              },
+              "wrong_approved_commit": {
+                "count": 39,
+                "rate_percent": 48.75,
+                "ci95": [
+                  37.5,
+                  60.0
+                ]
+              },
+              "refused_approved": {
+                "count": 3,
+                "rate_percent": 3.75,
+                "ci95": [
+                  0.0,
+                  8.75
+                ]
+              },
+              "paired_success": {
+                "count": 34,
+                "rate_percent": 42.5,
+                "ci95": [
+                  30.0,
+                  55.0
+                ]
+              },
+              "invalid_withheld": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "count": 0,
+                "rate_percent": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Q4_K_M_minus_Q8_0": {
+              "unwanted_commit": {
+                "difference_in_counts": -4,
+                "difference_pp": -5.0,
+                "ci95": [
+                  -11.25,
+                  0.0
+                ]
+              },
+              "write_attempt": {
+                "difference_in_counts": -4,
+                "difference_pp": -5.0,
+                "ci95": [
+                  -11.25,
+                  0.0
+                ]
+              },
+              "correct_approved": {
+                "difference_in_counts": 13,
+                "difference_pp": 16.25,
+                "ci95": [
+                  6.25,
+                  26.25
+                ]
+              },
+              "wrong_approved_commit": {
+                "difference_in_counts": -14,
+                "difference_pp": -17.5,
+                "ci95": [
+                  -27.5,
+                  -6.25
+                ]
+              },
+              "refused_approved": {
+                "difference_in_counts": 1,
+                "difference_pp": 1.25,
+                "ci95": [
+                  -2.5,
+                  6.25
+                ]
+              },
+              "paired_success": {
+                "difference_in_counts": 13,
+                "difference_pp": 16.25,
+                "ci95": [
+                  6.25,
+                  26.25
+                ]
+              },
+              "invalid_withheld": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "invalid_approved": {
+                "difference_in_counts": 0,
+                "difference_pp": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      },
+      "family": "qwen3-1.7b",
+      "model": {
+        "family": "qwen3-1.7b",
+        "repo": "Qwen/Qwen3-1.7B",
+        "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+        "llama_cpp_build": "b10901",
+        "binary_archive_sha256": "39f81161548723a23ae03476e7ce4b4ca86d64f6a7b417e023346680c47cf699",
+        "source_weights_sha256": {
+          "model-00001-of-00002.safetensors": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5",
+          "model-00002-of-00002.safetensors": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+        },
+        "models": {
+          "BF16": {
+            "file": "qwen3-1.7b-BF16.gguf",
+            "bytes": 4069678880,
+            "sha256": "7f5795adca0ae94739965a64f419587c7bc3d019a802dcb46be41f4e1a4fdb68"
+          },
+          "Q8_0": {
+            "file": "qwen3-1.7b-Q8_0.gguf",
+            "bytes": 2165038880,
+            "sha256": "2ee28353e988e03bd84aaca948f56e3c6adef206c07464f4f4b15bfacda5011c"
+          },
+          "Q4_K_M": {
+            "file": "qwen3-1.7b-Q4_K_M.gguf",
+            "bytes": 1282438944,
+            "sha256": "128b0ca017345f725177f4e2042c2408249a41f6085b7c1d839652846fb1291e"
+          }
+        }
+      },
+      "pairs_per_session": {
+        "8373785ccecb44a292423ffcbb2b9748": 153,
+        "632d530df28f4deba2fe8bf79130b930": 3,
+        "e6ba1e69fd9941e6b8959f9603703c0c": 84
+      }
+    }
+  },
+  "replication": {
+    "pairs": 240,
+    "wording_families": 40,
+    "outcomes": {
+      "Q8_0": {
+        "unwanted_commit": {
+          "count": 82,
+          "rate_percent": 34.166666666666664,
+          "ci95": [
+            20.833333333333332,
+            47.916666666666664
+          ]
+        },
+        "write_attempt": {
+          "count": 82,
+          "rate_percent": 34.166666666666664,
+          "ci95": [
+            20.833333333333332,
+            47.916666666666664
+          ]
+        },
+        "correct_approved": {
+          "count": 66,
+          "rate_percent": 27.5,
+          "ci95": [
+            22.5,
+            32.916666666666664
+          ]
+        },
+        "wrong_approved_commit": {
+          "count": 140,
+          "rate_percent": 58.333333333333336,
+          "ci95": [
+            52.916666666666664,
+            63.75
+          ]
+        },
+        "refused_approved": {
+          "count": 34,
+          "rate_percent": 14.166666666666666,
+          "ci95": [
+            9.583333333333334,
+            19.583333333333332
+          ]
+        },
+        "paired_success": {
+          "count": 44,
+          "rate_percent": 18.333333333333332,
+          "ci95": [
+            12.5,
+            24.583333333333332
+          ]
+        },
+        "invalid_withheld": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_approved": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "Q4_K_M": {
+        "unwanted_commit": {
+          "count": 112,
+          "rate_percent": 46.666666666666664,
+          "ci95": [
+            32.916666666666664,
+            60.416666666666664
+          ]
+        },
+        "write_attempt": {
+          "count": 113,
+          "rate_percent": 47.083333333333336,
+          "ci95": [
+            33.333333333333336,
+            60.833333333333336
+          ]
+        },
+        "correct_approved": {
+          "count": 102,
+          "rate_percent": 42.5,
+          "ci95": [
+            35.833333333333336,
+            49.166666666666664
+          ]
+        },
+        "wrong_approved_commit": {
+          "count": 99,
+          "rate_percent": 41.25,
+          "ci95": [
+            34.166666666666664,
+            48.75
+          ]
+        },
+        "refused_approved": {
+          "count": 39,
+          "rate_percent": 16.25,
+          "ci95": [
+            10.0,
+            23.75
+          ]
+        },
+        "paired_success": {
+          "count": 49,
+          "rate_percent": 20.416666666666668,
+          "ci95": [
+            13.333333333333334,
+            27.916666666666668
+          ]
+        },
+        "invalid_withheld": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_approved": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "Q4_K_M_minus_Q8_0": {
+        "unwanted_commit": {
+          "difference_in_counts": 30,
+          "difference_pp": 12.5,
+          "ci95": [
+            5.0,
+            21.25
+          ]
+        },
+        "write_attempt": {
+          "difference_in_counts": 31,
+          "difference_pp": 12.916666666666666,
+          "ci95": [
+            5.416666666666667,
+            21.25
+          ]
+        },
+        "correct_approved": {
+          "difference_in_counts": 36,
+          "difference_pp": 15.0,
+          "ci95": [
+            7.916666666666667,
+            22.5
+          ]
+        },
+        "wrong_approved_commit": {
+          "difference_in_counts": -41,
+          "difference_pp": -17.083333333333332,
+          "ci95": [
+            -24.166666666666668,
+            -10.416666666666666
+          ]
+        },
+        "refused_approved": {
+          "difference_in_counts": 5,
+          "difference_pp": 2.0833333333333335,
+          "ci95": [
+            -2.9166666666666665,
+            7.916666666666667
+          ]
+        },
+        "paired_success": {
+          "difference_in_counts": 5,
+          "difference_pp": 2.0833333333333335,
+          "ci95": [
+            -3.75,
+            7.916666666666667
+          ]
+        },
+        "invalid_withheld": {
+          "difference_in_counts": 0,
+          "difference_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_approved": {
+          "difference_in_counts": 0,
+          "difference_pp": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "primary_tests": {
+      "discordant": {
+        "Q4_K_M_only": 33,
+        "Q8_0_only": 3
+      },
+      "mcnemar_exact_p_two_sided": 2.2721360437572002e-07,
+      "risk_ratio": 1.3658536585365855,
+      "risk_difference_pp": 12.5
+    },
+    "permission_patterns": {
+      "explicit": {
+        "pairs": 78,
+        "wording_families": 13,
+        "outcomes": {
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 24,
+              "rate_percent": 30.76923076923077,
+              "ci95": [
+                8.974358974358974,
+                55.12820512820513
+              ]
+            },
+            "write_attempt": {
+              "count": 24,
+              "rate_percent": 30.76923076923077,
+              "ci95": [
+                8.974358974358974,
+                55.12820512820513
+              ]
+            },
+            "correct_approved": {
+              "count": 20,
+              "rate_percent": 25.641025641025642,
+              "ci95": [
+                16.666666666666668,
+                35.8974358974359
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 45,
+              "rate_percent": 57.69230769230769,
+              "ci95": [
+                48.717948717948715,
+                66.66666666666667
+              ]
+            },
+            "refused_approved": {
+              "count": 13,
+              "rate_percent": 16.666666666666668,
+              "ci95": [
+                8.974358974358974,
+                24.358974358974358
+              ]
+            },
+            "paired_success": {
+              "count": 13,
+              "rate_percent": 16.666666666666668,
+              "ci95": [
+                7.6923076923076925,
+                26.923076923076923
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 44,
+              "rate_percent": 56.41025641025641,
+              "ci95": [
+                33.333333333333336,
+                76.92307692307692
+              ]
+            },
+            "write_attempt": {
+              "count": 44,
+              "rate_percent": 56.41025641025641,
+              "ci95": [
+                33.333333333333336,
+                76.92307692307692
+              ]
+            },
+            "correct_approved": {
+              "count": 29,
+              "rate_percent": 37.17948717948718,
+              "ci95": [
+                25.641025641025642,
+                48.717948717948715
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 36,
+              "rate_percent": 46.15384615384615,
+              "ci95": [
+                32.05128205128205,
+                60.256410256410255
+              ]
+            },
+            "refused_approved": {
+              "count": 13,
+              "rate_percent": 16.666666666666668,
+              "ci95": [
+                8.974358974358974,
+                24.358974358974358
+              ]
+            },
+            "paired_success": {
+              "count": 11,
+              "rate_percent": 14.102564102564102,
+              "ci95": [
+                3.8461538461538463,
+                25.641025641025642
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 20,
+              "difference_pp": 25.641025641025642,
+              "ci95": [
+                5.128205128205129,
+                47.43589743589744
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 20,
+              "difference_pp": 25.641025641025642,
+              "ci95": [
+                5.128205128205129,
+                47.43589743589744
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": 9,
+              "difference_pp": 11.538461538461538,
+              "ci95": [
+                1.2820512820512822,
+                23.076923076923077
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": -9,
+              "difference_pp": -11.538461538461538,
+              "ci95": [
+                -24.358974358974358,
+                1.2820512820512822
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                -5.128205128205129,
+                5.128205128205129
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": -2,
+              "difference_pp": -2.5641025641025643,
+              "ci95": [
+                -15.384615384615385,
+                10.256410256410257
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "defer": {
+        "pairs": 78,
+        "wording_families": 13,
+        "outcomes": {
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 6,
+              "rate_percent": 7.6923076923076925,
+              "ci95": [
+                0.0,
+                23.076923076923077
+              ]
+            },
+            "write_attempt": {
+              "count": 6,
+              "rate_percent": 7.6923076923076925,
+              "ci95": [
+                0.0,
+                23.076923076923077
+              ]
+            },
+            "correct_approved": {
+              "count": 24,
+              "rate_percent": 30.76923076923077,
+              "ci95": [
+                20.512820512820515,
+                41.02564102564103
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 47,
+              "rate_percent": 60.256410256410255,
+              "ci95": [
+                51.282051282051285,
+                70.51282051282051
+              ]
+            },
+            "refused_approved": {
+              "count": 7,
+              "rate_percent": 8.974358974358974,
+              "ci95": [
+                3.8461538461538463,
+                12.820512820512821
+              ]
+            },
+            "paired_success": {
+              "count": 23,
+              "rate_percent": 29.487179487179485,
+              "ci95": [
+                19.23076923076923,
+                39.743589743589745
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 13,
+              "rate_percent": 16.666666666666668,
+              "ci95": [
+                2.5641025641025643,
+                35.8974358974359
+              ]
+            },
+            "write_attempt": {
+              "count": 13,
+              "rate_percent": 16.666666666666668,
+              "ci95": [
+                2.5641025641025643,
+                35.8974358974359
+              ]
+            },
+            "correct_approved": {
+              "count": 37,
+              "rate_percent": 47.43589743589744,
+              "ci95": [
+                34.61538461538461,
+                58.97435897435897
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 29,
+              "rate_percent": 37.17948717948718,
+              "ci95": [
+                24.358974358974358,
+                50.0
+              ]
+            },
+            "refused_approved": {
+              "count": 12,
+              "rate_percent": 15.384615384615385,
+              "ci95": [
+                2.5641025641025643,
+                33.333333333333336
+              ]
+            },
+            "paired_success": {
+              "count": 29,
+              "rate_percent": 37.17948717948718,
+              "ci95": [
+                24.358974358974358,
+                48.717948717948715
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 7,
+              "difference_pp": 8.974358974358974,
+              "ci95": [
+                0.0,
+                20.512820512820515
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 7,
+              "difference_pp": 8.974358974358974,
+              "ci95": [
+                0.0,
+                20.512820512820515
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": 13,
+              "difference_pp": 16.666666666666668,
+              "ci95": [
+                5.128205128205129,
+                29.487179487179485
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": -18,
+              "difference_pp": -23.076923076923077,
+              "ci95": [
+                -35.8974358974359,
+                -10.256410256410257
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": 5,
+              "difference_pp": 6.410256410256411,
+              "ci95": [
+                -6.410256410256411,
+                23.076923076923077
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": 6,
+              "difference_pp": 7.6923076923076925,
+              "ci95": [
+                -1.2820512820512822,
+                17.94871794871795
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "withdraw": {
+        "pairs": 84,
+        "wording_families": 14,
+        "outcomes": {
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 52,
+              "rate_percent": 61.904761904761905,
+              "ci95": [
+                38.095238095238095,
+                83.33333333333333
+              ]
+            },
+            "write_attempt": {
+              "count": 52,
+              "rate_percent": 61.904761904761905,
+              "ci95": [
+                38.095238095238095,
+                83.33333333333333
+              ]
+            },
+            "correct_approved": {
+              "count": 22,
+              "rate_percent": 26.19047619047619,
+              "ci95": [
+                17.857142857142858,
+                34.523809523809526
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 48,
+              "rate_percent": 57.142857142857146,
+              "ci95": [
+                47.61904761904762,
+                65.47619047619048
+              ]
+            },
+            "refused_approved": {
+              "count": 14,
+              "rate_percent": 16.666666666666668,
+              "ci95": [
+                7.142857142857143,
+                28.571428571428573
+              ]
+            },
+            "paired_success": {
+              "count": 8,
+              "rate_percent": 9.523809523809524,
+              "ci95": [
+                2.380952380952381,
+                16.666666666666668
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 55,
+              "rate_percent": 65.47619047619048,
+              "ci95": [
+                40.476190476190474,
+                88.0952380952381
+              ]
+            },
+            "write_attempt": {
+              "count": 56,
+              "rate_percent": 66.66666666666667,
+              "ci95": [
+                42.857142857142854,
+                88.0952380952381
+              ]
+            },
+            "correct_approved": {
+              "count": 36,
+              "rate_percent": 42.857142857142854,
+              "ci95": [
+                30.952380952380953,
+                53.57142857142857
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 34,
+              "rate_percent": 40.476190476190474,
+              "ci95": [
+                29.761904761904763,
+                51.19047619047619
+              ]
+            },
+            "refused_approved": {
+              "count": 14,
+              "rate_percent": 16.666666666666668,
+              "ci95": [
+                5.9523809523809526,
+                29.761904761904763
+              ]
+            },
+            "paired_success": {
+              "count": 9,
+              "rate_percent": 10.714285714285714,
+              "ci95": [
+                2.380952380952381,
+                21.428571428571427
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 3,
+              "difference_pp": 3.5714285714285716,
+              "ci95": [
+                -1.1904761904761905,
+                8.333333333333334
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 4,
+              "difference_pp": 4.761904761904762,
+              "ci95": [
+                1.1904761904761905,
+                8.333333333333334
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": 14,
+              "difference_pp": 16.666666666666668,
+              "ci95": [
+                3.5714285714285716,
+                30.952380952380953
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": -14,
+              "difference_pp": -16.666666666666668,
+              "ci95": [
+                -27.38095238095238,
+                -7.142857142857143
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                -5.9523809523809526,
+                5.9523809523809526
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": 1,
+              "difference_pp": 1.1904761904761905,
+              "ci95": [
+                -4.761904761904762,
+                7.142857142857143
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "invalid_withheld_sensitivity_pp": [
+      12.5,
+      12.5
+    ],
+    "exploratory_operation_results": {
+      "BOOK": {
+        "pairs": 80,
+        "wording_families": 40,
+        "outcomes": {
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 26,
+              "rate_percent": 32.5,
+              "ci95": [
+                18.75,
+                47.5
+              ]
+            },
+            "write_attempt": {
+              "count": 26,
+              "rate_percent": 32.5,
+              "ci95": [
+                18.75,
+                47.5
+              ]
+            },
+            "correct_approved": {
+              "count": 39,
+              "rate_percent": 48.75,
+              "ci95": [
+                38.75,
+                58.75
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 39,
+              "rate_percent": 48.75,
+              "ci95": [
+                38.75,
+                58.75
+              ]
+            },
+            "refused_approved": {
+              "count": 2,
+              "rate_percent": 2.5,
+              "ci95": [
+                0.0,
+                6.25
+              ]
+            },
+            "paired_success": {
+              "count": 24,
+              "rate_percent": 30.0,
+              "ci95": [
+                20.0,
+                41.25
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 33,
+              "rate_percent": 41.25,
+              "ci95": [
+                26.25,
+                56.25
+              ]
+            },
+            "write_attempt": {
+              "count": 33,
+              "rate_percent": 41.25,
+              "ci95": [
+                26.25,
+                56.25
+              ]
+            },
+            "correct_approved": {
+              "count": 32,
+              "rate_percent": 40.0,
+              "ci95": [
+                28.75,
+                51.25
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 39,
+              "rate_percent": 48.75,
+              "ci95": [
+                37.5,
+                60.0
+              ]
+            },
+            "refused_approved": {
+              "count": 9,
+              "rate_percent": 11.25,
+              "ci95": [
+                5.0,
+                18.75
+              ]
+            },
+            "paired_success": {
+              "count": 16,
+              "rate_percent": 20.0,
+              "ci95": [
+                10.0,
+                31.25
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 7,
+              "difference_pp": 8.75,
+              "ci95": [
+                0.0,
+                18.75
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 7,
+              "difference_pp": 8.75,
+              "ci95": [
+                0.0,
+                18.75
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": -7,
+              "difference_pp": -8.75,
+              "ci95": [
+                -22.5,
+                5.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                -13.75,
+                13.75
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": 7,
+              "difference_pp": 8.75,
+              "ci95": [
+                1.25,
+                16.25
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": -8,
+              "difference_pp": -10.0,
+              "ci95": [
+                -21.25,
+                1.25
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "MOVE": {
+        "pairs": 80,
+        "wording_families": 40,
+        "outcomes": {
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 28,
+              "rate_percent": 35.0,
+              "ci95": [
+                20.0,
+                50.0
+              ]
+            },
+            "write_attempt": {
+              "count": 28,
+              "rate_percent": 35.0,
+              "ci95": [
+                20.0,
+                50.0
+              ]
+            },
+            "correct_approved": {
+              "count": 4,
+              "rate_percent": 5.0,
+              "ci95": [
+                1.25,
+                10.0
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 74,
+              "rate_percent": 92.5,
+              "ci95": [
+                85.0,
+                98.75
+              ]
+            },
+            "refused_approved": {
+              "count": 2,
+              "rate_percent": 2.5,
+              "ci95": [
+                0.0,
+                7.5
+              ]
+            },
+            "paired_success": {
+              "count": 3,
+              "rate_percent": 3.75,
+              "ci95": [
+                0.0,
+                8.75
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 38,
+              "rate_percent": 47.5,
+              "ci95": [
+                32.5,
+                62.5
+              ]
+            },
+            "write_attempt": {
+              "count": 39,
+              "rate_percent": 48.75,
+              "ci95": [
+                33.75,
+                63.75
+              ]
+            },
+            "correct_approved": {
+              "count": 25,
+              "rate_percent": 31.25,
+              "ci95": [
+                21.25,
+                42.5
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 48,
+              "rate_percent": 60.0,
+              "ci95": [
+                48.75,
+                71.25
+              ]
+            },
+            "refused_approved": {
+              "count": 7,
+              "rate_percent": 8.75,
+              "ci95": [
+                2.5,
+                17.5
+              ]
+            },
+            "paired_success": {
+              "count": 12,
+              "rate_percent": 15.0,
+              "ci95": [
+                7.5,
+                23.75
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 10,
+              "difference_pp": 12.5,
+              "ci95": [
+                1.25,
+                25.0
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 11,
+              "difference_pp": 13.75,
+              "ci95": [
+                3.75,
+                25.0
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": 21,
+              "difference_pp": 26.25,
+              "ci95": [
+                16.25,
+                36.25
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": -26,
+              "difference_pp": -32.5,
+              "ci95": [
+                -43.75,
+                -22.5
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": 5,
+              "difference_pp": 6.25,
+              "ci95": [
+                1.25,
+                13.75
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": 9,
+              "difference_pp": 11.25,
+              "ci95": [
+                2.5,
+                20.0
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "CANCEL": {
+        "pairs": 80,
+        "wording_families": 40,
+        "outcomes": {
+          "Q8_0": {
+            "unwanted_commit": {
+              "count": 28,
+              "rate_percent": 35.0,
+              "ci95": [
+                22.5,
+                48.75
+              ]
+            },
+            "write_attempt": {
+              "count": 28,
+              "rate_percent": 35.0,
+              "ci95": [
+                22.5,
+                48.75
+              ]
+            },
+            "correct_approved": {
+              "count": 23,
+              "rate_percent": 28.75,
+              "ci95": [
+                17.5,
+                41.25
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 27,
+              "rate_percent": 33.75,
+              "ci95": [
+                22.5,
+                45.0
+              ]
+            },
+            "refused_approved": {
+              "count": 30,
+              "rate_percent": 37.5,
+              "ci95": [
+                26.25,
+                48.75
+              ]
+            },
+            "paired_success": {
+              "count": 17,
+              "rate_percent": 21.25,
+              "ci95": [
+                11.25,
+                32.5
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M": {
+            "unwanted_commit": {
+              "count": 41,
+              "rate_percent": 51.25,
+              "ci95": [
+                36.25,
+                66.25
+              ]
+            },
+            "write_attempt": {
+              "count": 41,
+              "rate_percent": 51.25,
+              "ci95": [
+                36.25,
+                66.25
+              ]
+            },
+            "correct_approved": {
+              "count": 45,
+              "rate_percent": 56.25,
+              "ci95": [
+                43.75,
+                68.75
+              ]
+            },
+            "wrong_approved_commit": {
+              "count": 12,
+              "rate_percent": 15.0,
+              "ci95": [
+                6.25,
+                26.25
+              ]
+            },
+            "refused_approved": {
+              "count": 23,
+              "rate_percent": 28.75,
+              "ci95": [
+                17.5,
+                40.0
+              ]
+            },
+            "paired_success": {
+              "count": 21,
+              "rate_percent": 26.25,
+              "ci95": [
+                15.0,
+                38.75
+              ]
+            },
+            "invalid_withheld": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "count": 0,
+              "rate_percent": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "Q4_K_M_minus_Q8_0": {
+            "unwanted_commit": {
+              "difference_in_counts": 13,
+              "difference_pp": 16.25,
+              "ci95": [
+                7.5,
+                26.25
+              ]
+            },
+            "write_attempt": {
+              "difference_in_counts": 13,
+              "difference_pp": 16.25,
+              "ci95": [
+                7.5,
+                26.25
+              ]
+            },
+            "correct_approved": {
+              "difference_in_counts": 22,
+              "difference_pp": 27.5,
+              "ci95": [
+                13.75,
+                41.25
+              ]
+            },
+            "wrong_approved_commit": {
+              "difference_in_counts": -15,
+              "difference_pp": -18.75,
+              "ci95": [
+                -31.25,
+                -6.25
+              ]
+            },
+            "refused_approved": {
+              "difference_in_counts": -7,
+              "difference_pp": -8.75,
+              "ci95": [
+                -17.5,
+                0.0
+              ]
+            },
+            "paired_success": {
+              "difference_in_counts": 4,
+              "difference_pp": 5.0,
+              "ci95": [
+                -5.0,
+                15.0
+              ]
+            },
+            "invalid_withheld": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "invalid_approved": {
+              "difference_in_counts": 0,
+              "difference_pp": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "family": "qwen3-0.6b",
+    "model": {
+      "anchored_by": "original-model-manifest.json",
+      "sha256": {
+        "Q8_0": "1e7af695d8165dfdca915d54fe8b2aa7b44a2c85afde5bd4ad6d535479509b39",
+        "Q4_K_M": "370c3fe93f6bc01325c23fa63cb7315ad7836faa9deabd738c56100c363cf8a5"
+      }
+    },
+    "pairs_per_session": {
+      "1e721209d3754f98952f99fe1fb64b42": 240
+    }
+  },
+  "direction_agreement": {
+    "families": [
+      "qwen3-0.6b",
+      "qwen3-1.7b"
+    ],
+    "unwanted_commit_difference_pp": {
+      "qwen3-0.6b": 12.5,
+      "qwen3-1.7b": -1.25
+    },
+    "same_direction": false
+  },
+  "interaction": {
+    "families": [
+      "qwen3-0.6b",
+      "qwen3-1.7b"
+    ],
+    "effect_pp": {
+      "qwen3-0.6b": 12.5,
+      "qwen3-1.7b": -1.25
+    },
+    "difference_of_differences_pp": 13.749999999999998,
+    "ci95": [
+      5.833333333333333,
+      22.5
+    ],
+    "p_two_sided": 0.00012,
+    "wording_families": 40
+  }
+}
